@@ -1,0 +1,5 @@
+The company operates multiple internal servers for handling customer data.
+In March 2024, the primary application server experienced downtime.
+The issue was caused by excessive memory usage.
+This was due to an unoptimized background process causing a memory leak.
+Engineers resolved it by patching the module and restarting services.

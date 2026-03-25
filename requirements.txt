@@ -1,0 +1,4 @@
+sentence-transformers
+ctransformers
+faiss-cpu
+numpy
